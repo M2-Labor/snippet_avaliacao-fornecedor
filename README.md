@@ -1,6 +1,7 @@
 # avaliacao-fornecedor
 
 [![CI](https://github.com/M2-Labor/snippet_avaliacao-fornecedor/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_avaliacao-fornecedor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-9%20passed-brightgreen)
 
 Avaliação de fornecedores de tecnologia por critérios ponderados: escopo,
 prazo, qualidade, custo e aceite. Gera nota, classificação e ranking.
